@@ -6,7 +6,7 @@
 id: marketing-daily                 # 영문 소문자·숫자·하이픈. 저장소 이름과 같게 (예: finance-daily)
 name: 마케팅전략팀 Daily Newsletter                 # 뉴스레터 이름 (사이트 제목, 텔레그램 첫 줄 [이름])
 cover_word: MKT               # 사이트 바닥 큰 글자 (2~4자)
-description: 경쟁사 상품·캠페인, 고객·마케팅 트렌드, 금리·시장 동향을 평일 오전 9시에 정리합니다.
+description: 경쟁사 상품·캠페인, 고객·마케팅 트렌드, 금리·재테크 동향과 전일 주요 기사를 평일 오전 9시에 정리합니다.
 frequency_label: 평일 오전 9시
 team: 하나캐피탈 마케팅전략팀
 news_title: 시장·마케팅 동향           # 사이트 '이번 호 ○○' 제목
@@ -29,4 +29,4 @@ collection_window: "전일 08:00 ~ 당일 08:00 (KST)"   # 끝 = publish_at의 �
 guardrails:                    # kit/scripts/build.py가 발행 전에 자동 검사
   exclude_terms: [부고]            # 이 단어가 들어간 기사는 발행 불가 (예: 자사 기사 제외 시 '하나캐피탈')
   banned_phrases: [왜 중요한가, 편집자 메모, 한눈에 보기, 핵심 포인트, 게임체인저, 획기적, 혁신적, 눈길, 해요, 에요, 어요, "!", 대외비]
-  max_items: 8
+  max_items: 9
