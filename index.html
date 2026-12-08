@@ -827,7 +827,7 @@ fetch('data/meta.json', {cache: 'no-store'}).then(r => r.json()).then(m => {
         <div class="news-box" id="news">
           <div class="news-h"><h2 class="sh" id="h-news">이번 호 ${esc(meta.news_title || '주요 동향')}</h2></div>
           <div class="tabs"><div class="seg" role="tablist" aria-label="동향 구분">${is.sections.map(sec => `
-            <button type="button" role="tab" id="tb-${esc(sec.id)}" aria-controls="tp-${esc(sec.id)}" aria-selected="${sec.id === first}" tabindex="${sec.id === first ? 0 : -1}" data-tab="${esc(sec.id)}">${esc(sec.title)}<span class="c num">${sec.items.length}건</span></button>`).join('')}
+            <button type="button" role="tab" id="tb-${esc(sec.id)}" aria-controls="tp-${esc(sec.id)}" aria-selected="${sec.id === first}" tabindex="${sec.id === first ? 0 : -1}" data-tab="${esc(sec.id)}">${esc(sec.title)}<span class="c num">(${sec.items.length}건)</span></button>`).join('')}
           </div></div>
           ${is.sections.map(sec => `
           <div class="tabp" role="tabpanel" id="tp-${esc(sec.id)}" aria-labelledby="tb-${esc(sec.id)}" tabindex="0"${sec.id === first ? '' : ' hidden'}>
